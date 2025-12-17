@@ -1,0 +1,259 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/lenovo/ontologies/2025/11/untitled-ontology-4"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/lenovo/ontologies/2025/11/untitled-ontology-4">
+    <Prefix name="" IRI="http://www.semanticweb.org/lenovo/ontologies/2025/11/untitled-ontology-4/"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="#Base"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Formula"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Height"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Input"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Length"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Rectangle"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Shape"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Side"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Square"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Triangle"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Width"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasFormula"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#requiresInput"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#solvedBy"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasFormula"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#inputValue"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#RectangleFormula"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SquareFormula"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#TriangleFormula"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#base1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#height1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#legnth1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#side1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#width1"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="#Base"/>
+        <Class IRI="#Input"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Height"/>
+        <Class IRI="#Input"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Length"/>
+        <Class IRI="#Input"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Rectangle"/>
+        <Class IRI="#Shape"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Side"/>
+        <Class IRI="#Input"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Square"/>
+        <Class IRI="#Shape"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Triangle"/>
+        <Class IRI="#Shape"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Width"/>
+        <Class IRI="#Input"/>
+    </SubClassOf>
+    <ClassAssertion>
+        <Class IRI="#Formula"/>
+        <NamedIndividual IRI="#RectangleFormula"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Formula"/>
+        <NamedIndividual IRI="#SquareFormula"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Formula"/>
+        <NamedIndividual IRI="#TriangleFormula"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Base"/>
+        <NamedIndividual IRI="#base1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Height"/>
+        <NamedIndividual IRI="#height1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Length"/>
+        <NamedIndividual IRI="#legnth1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Side"/>
+        <NamedIndividual IRI="#side1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Width"/>
+        <NamedIndividual IRI="#width1"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasFormula"/>
+        <NamedIndividual IRI="#RectangleFormula"/>
+        <NamedIndividual IRI="#legnth1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasFormula"/>
+        <NamedIndividual IRI="#RectangleFormula"/>
+        <NamedIndividual IRI="#width1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasFormula"/>
+        <NamedIndividual IRI="#SquareFormula"/>
+        <NamedIndividual IRI="#side1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasFormula"/>
+        <NamedIndividual IRI="#TriangleFormula"/>
+        <NamedIndividual IRI="#base1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasFormula"/>
+        <NamedIndividual IRI="#TriangleFormula"/>
+        <NamedIndividual IRI="#height1"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasFormula"/>
+        <NamedIndividual IRI="#RectangleFormula"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#float">0.0</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasFormula"/>
+        <NamedIndividual IRI="#RectangleFormula"/>
+        <Literal>&quot;A=length*width&quot;</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasFormula"/>
+        <NamedIndividual IRI="#SquareFormula"/>
+        <Literal>&quot;A=side*side&quot;</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#inputValue"/>
+        <NamedIndividual IRI="#SquareFormula"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#float">0.0</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasFormula"/>
+        <NamedIndividual IRI="#TriangleFormula"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#float">0.0</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasFormula"/>
+        <NamedIndividual IRI="#TriangleFormula"/>
+        <Literal>&quot;A=0.5*base*height&quot;</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasFormula"/>
+        <Class IRI="#Shape"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#requiresInput"/>
+        <Class IRI="#Shape"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#solvedBy"/>
+        <Class IRI="#Shape"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasFormula"/>
+        <Class IRI="#Formula"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#requiresInput"/>
+        <Class IRI="#Input"/>
+    </ObjectPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="#inputValue"/>
+        <Class IRI="#Input"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#inputValue"/>
+        <Datatype abbreviatedIRI="xsd:float"/>
+    </DataPropertyRange>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#RectangleFormula</IRI>
+        <Literal>length × width</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SquareFormula</IRI>
+        <Literal>side × side</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#TriangleFormula</IRI>
+        <Literal>0.5 × base × height</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#legnth1</IRI>
+        <Literal>length1</Literal>
+    </AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
